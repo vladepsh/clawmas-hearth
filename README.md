@@ -1,5 +1,4 @@
 # Clawmas Hearth
-**Private GitHub review candidate. Not yet approved for publication.**
 
 The power goes out. Hearth helps you decide what to keep on by estimating how long a battery will last under different loads.
 
@@ -20,4 +19,4 @@ In a previous run, OpenClaw invoked `hearth_plan_estimate`; a local Qwen model s
 The sanitized CLI source here is a separate review candidate; its live image pin is intentionally **unset**. Do not install or run it live until an approved image has been built, pinned and checked. See [live reproduction prerequisites](docs/LIVE-REPRODUCTION.md), [rights and approvals](docs/RIGHTS.md), and [manifest](CONTENTS.md).
 
 ## Contest and demo
-Target track: **All I Want for Clawmas**, with **North Pole Security** opt-in after review. [Contest](https://dev.to/challenges/openclaw-2026-12-16) · [DGX survey](https://dev.to/survey/openshell-feedback-survey-9c7dbf60). The updated demo is private; no public link is assigned to it here. The earlier unlisted cut is not the corrected review cut. Do not insert a substitute URL.
+Target track: **All I Want for Clawmas**, with **North Pole Security** opt-in after review. [Contest](https://dev.to/challenges/openclaw-2026-12-16) · [DGX survey](https://dev.to/survey/openshell-feedback-survey-9c7dbf60). The corrected demo is not linked here. The earlier unlisted cut is not the corrected review cut. Do not insert a substitute URL.
