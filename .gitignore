@@ -1,0 +1,11 @@
+node_modules/
+__pycache__/
+*.pyc
+.env*
+*.pem
+*.key
+*.log
+*.jsonl
+*.tar*
+*.zip
+.DS_Store
