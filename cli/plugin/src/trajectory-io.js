@@ -1,0 +1,4 @@
+import { open } from "node:fs/promises";
+import { constants } from "node:fs";
+export async function readBounded(path, limit) { if (!Number.isSafeInteger(limit) || limit < 1 || constants.O_NOFOLLOW === undefined) throw new Error("invalid read limit"); const f = await open(path, constants.O_RDONLY | constants.O_NOFOLLOW); try { const s = await f.stat(); if (!s.isFile() || s.size > limit) throw new Error("invalid file"); const b = Buffer.alloc(limit + 1); let n = 0; while (n < b.length) { const { bytesRead } = await f.read(b, n, b.length - n, null); if (!bytesRead) break; n += bytesRead; } if (n > limit) throw new Error("file too large"); return b.subarray(0, n); } finally { await f.close(); } }
+export function parseEvents(bytes) { const lines = bytes.toString("utf8").split("\n").filter(Boolean); if (lines.length > 10000) throw new Error("too many events"); return lines.map(line => JSON.parse(line)); }

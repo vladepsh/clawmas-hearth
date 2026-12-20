@@ -1,0 +1,28 @@
+{
+  "battery": {
+    "ratedWh": 512,
+    "chargePct": 100,
+    "reservePct": 20,
+    "efficiencyPct": 85
+  },
+  "selectedLoads": [
+    {
+      "id": "light",
+      "watts": 40,
+      "dutyFactor": 1
+    }
+  ],
+  "deferredLoads": [
+    {
+      "id": "kettle",
+      "watts": 300,
+      "dutyFactor": 1
+    }
+  ],
+  "checklist": [
+    {
+      "id": "water",
+      "done": false
+    }
+  ]
+}

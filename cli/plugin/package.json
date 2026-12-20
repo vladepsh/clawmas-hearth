@@ -1,0 +1,44 @@
+{
+  "name": "openclaw-plugin-hearth-plan",
+  "version": "0.1.0",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "plugin:validate": "openclaw plugins validate --entry ./src/plan-entry.js"
+  },
+  "files": [
+    "src/plan-entry.js",
+    "src/adapter.js",
+    "src/contest-adapter.js",
+    "runner.py",
+    "sandbox_journal.py",
+    "contest/runner_contest.py",
+    "openclaw.plugin.json",
+    "README.md"
+  ],
+  "peerDependencies": {
+    "openclaw": ">=2026.5.17"
+  },
+  "dependencies": {
+    "typebox": "1.4.10"
+  },
+  "devDependencies": {
+    "openclaw": "2026.12.14",
+    "typescript": "7.0.2",
+    "vitest": "3.2.0"
+  },
+  "engines": {
+    "node": ">=24.16.0 <25 || >=26.1.0"
+  },
+  "openclaw": {
+    "extensions": [
+      "./src/plan-entry.js"
+    ],
+    "compat": {
+      "pluginApi": ">=2026.5.17"
+    },
+    "build": {
+      "openclawVersion": "2026.12.14"
+    }
+  }
+}

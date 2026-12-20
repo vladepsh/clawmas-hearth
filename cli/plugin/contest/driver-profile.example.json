@@ -1,0 +1,11 @@
+{
+  "openclaw_cli": "<DISPOSABLE_ROOT>/openclaw",
+  "state_dir": "<DISPOSABLE_ROOT>/state",
+  "config_path": "<DISPOSABLE_ROOT>/openclaw-config.json",
+  "home": "<DISPOSABLE_ROOT>/home",
+  "path": "/usr/local/bin:/usr/bin:/bin",
+  "model": "llama-cpp/qwen3.5-4b-q4_k_m",
+  "gateway": "hearth-contest-disposable",
+  "gateway_endpoint": "<AUTHENTICATED_LOOPBACK_HTTPS_ENDPOINT>",
+  "runner_profile": "<DISPOSABLE_ROOT>/runner-profile.json"
+}

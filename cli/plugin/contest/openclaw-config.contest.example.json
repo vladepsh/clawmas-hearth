@@ -1,0 +1,52 @@
+{
+  "_comment": "Inert example for the opt-in contest profile. Every path is a placeholder; copy it, edit the paths, and point driver-profile.example.json at the copy. The policy is the one of isolated-config.proposal.json: sandbox all/session/openshell, workspaceAccess none, tools allow hearth-plan, deny exec/process/view_image, elevated disabled.",
+  "models": {
+    "mode": "merge",
+    "providers": {
+      "llama-cpp": {
+        "baseUrl": "<LOCAL_MODEL_LOOPBACK_ENDPOINT>",
+        "api": "openai-completions",
+        "timeoutSeconds": 600,
+        "models": [
+          {
+            "id": "qwen3.5-4b-q4_k_m",
+            "name": "Qwen3.5 4B (Q4_K_M)",
+            "api": "openai-completions",
+            "reasoning": true,
+            "input": ["text"],
+            "cost": { "input": 0, "output": 0, "cacheRead": 0, "cacheWrite": 0 },
+            "contextWindow": 65536,
+            "contextTokens": 65536,
+            "maxTokens": 16384,
+            "compat": { "supportsTools": true, "supportsUsageInStreaming": true, "toolSchemaProfile": "llamacpp" }
+          }
+        ]
+      }
+    }
+  },
+  "plugins": {
+    "allow": ["openshell", "hearth-plan"],
+    "load": { "paths": ["<DISPOSABLE_ROOT>/openshell-sandbox", "<DISPOSABLE_ROOT>/hearth-plan-plugin"] },
+    "entries": {
+      "openshell": { "enabled": true, "config": { "from": "hearth-contest:disposable", "mode": "remote" } },
+      "hearth-plan": { "enabled": true }
+    }
+  },
+  "agents": {
+    "defaults": { "sandbox": { "mode": "all", "backend": "openshell", "scope": "session", "workspaceAccess": "none" } },
+    "entries": {
+      "main": {
+        "workspace": "<DISPOSABLE_ROOT>/hearth-plan-plugin/test-workspace",
+        "tools": { "allow": ["hearth-plan"], "deny": ["exec", "process", "view_image"] }
+      }
+    }
+  },
+  "tools": {
+    "allow": ["hearth-plan"],
+    "deny": ["exec", "process", "view_image"],
+    "codeMode": { "enabled": false },
+    "sandbox": { "tools": { "allow": ["hearth-plan"], "deny": ["exec", "process", "view_image"] } },
+    "elevated": { "enabled": false },
+    "toolSearch": false
+  }
+}

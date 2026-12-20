@@ -1,0 +1,19 @@
+{
+  "id": "hearth-plan",
+  "name": "Hearth Plan",
+  "description": "Estimate a declared emergency power plan.",
+  "version": "0.1.0",
+  "configSchema": {
+    "type": "object",
+    "properties": {},
+    "additionalProperties": false
+  },
+  "activation": {
+    "onStartup": true
+  },
+  "contracts": {
+    "tools": [
+      "hearth_plan_estimate"
+    ]
+  }
+}

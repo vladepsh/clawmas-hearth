@@ -1,0 +1,4 @@
+# Private fallback candidate, not approved for build or execution.
+FROM docker.io/library/python@sha256:413bab3bc2e1bc14f71d29c71d145ea22d68feec25963f766508908417faec71
+COPY --chmod=0644 plan.py /usr/local/lib/hearth/plan.py
+CMD ["/bin/bash"]

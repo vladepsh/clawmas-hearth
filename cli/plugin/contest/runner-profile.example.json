@@ -1,0 +1,16 @@
+{
+  "cli": "<DISPOSABLE_ROOT>/openshell",
+  "journal_dir": "<DISPOSABLE_ROOT>/sandbox-journal",
+  "image": "<APPROVED_REBUILT_IMAGE_AT_DIGEST>",
+  "script": "/usr/local/lib/hearth/plan.py",
+  "gateway": "hearth-contest-disposable",
+  "gateway_endpoint": "<AUTHENTICATED_LOOPBACK_HTTPS_ENDPOINT>",
+  "gateway_auth": "authenticated",
+  "landlock": "hard_requirement",
+  "env": {
+    "PATH": "/usr/local/bin:/usr/bin:/bin",
+    "LANG": "C",
+    "HOME": "<DISPOSABLE_ROOT>/home"
+  },
+  "same_sandbox_proof": true
+}

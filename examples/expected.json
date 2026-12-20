@@ -1,0 +1,11 @@
+{
+  "usableWh": "348.16",
+  "choice": {
+    "averageW": "40",
+    "hoursRounded3": "8.704"
+  },
+  "allLoads": {
+    "averageW": "340",
+    "hoursRounded3": "1.024"
+  }
+}

@@ -1,0 +1,32 @@
+# Exact candidate contents
+
+- `.gitignore`
+- `Dockerfile.example`
+- `README.md`
+- `cli/plugin/README.md`
+- `cli/plugin/contest/driver-profile.example.json`
+- `cli/plugin/contest/openclaw-config.contest.example.json`
+- `cli/plugin/contest/runner-profile.example.json`
+- `cli/plugin/contest/runner_contest.py`
+- `cli/plugin/openclaw.plugin.json`
+- `cli/plugin/package-lock.json`
+- `cli/plugin/package.json`
+- `cli/plugin/runner.py`
+- `cli/plugin/sandbox_journal.py`
+- `cli/plugin/src/adapter.js`
+- `cli/plugin/src/contest-adapter.js`
+- `cli/plugin/src/contest-driver.js`
+- `cli/plugin/src/plan-entry.js`
+- `cli/plugin/src/plan-request.js`
+- `cli/plugin/src/preflight.js`
+- `cli/plugin/src/receipt.js`
+- `cli/plugin/src/trajectory-io.js`
+- `cli/run-example.mjs`
+- `docs/EVIDENCE.md`
+- `docs/LIVE-REPRODUCTION.md`
+- `docs/RIGHTS.md`
+- `examples/expected.json`
+- `examples/outage.json`
+- `hearth/plan.py`
+- `CONTENTS.md`
+- `SHA256SUMS`
