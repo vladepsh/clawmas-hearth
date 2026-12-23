@@ -16,12 +16,16 @@ In a verified external run with a fully charged 1024 Wh battery, 85% conversion 
 
 The form routes a request to OpenClaw 2026.12.14. A local Qwen model selects `hearth_plan_estimate`; the deterministic Python planner calculates inside NVIDIA OpenShell 0.1.11. The verified answer is returned to the browser. The model and administrative gateway are not exposed by the public web entry point.
 
+OpenClaw is responsible for the bounded tool workflow, not multiplication: the model selects the schema-constrained planner, the tool validates declared inputs and runs a fixed operation under a dedicated sandbox policy, and the verified response is returned after cleanup evidence. User-supplied commands and file paths are not accepted. The deterministic offline calculator is intentionally separate.
+
 In a separate real security demonstration using strict Landlock policy, we observed:
 - **ALLOW:** permitted scratch write/read succeeded.
 - **DENY:** a benign protected-directory write failed with `EACCES`.
 - **CLEANUP:** sandbox deletion confirmed by an empty dedicated gateway sandbox list.
 
 The public estimate and security demonstration are distinct real runs. The live deployment uses a separately built and verified official Python ARM64-based image, not the original contest-pinned image. The pinned planner source has SHA-256 `41721bf51d17d9098b8af494df43421548aa485d9050d811b3fb3bd0f1d9b4eb`.
+
+**Evidence and scope:** The 1,024 Wh estimate and the separate ALLOW/DENY/CLEANUP test were observed before the temporary tunnel was restored. The current HTTPS page and read-only status were checked after restoration; a fresh end-to-end calculation remains pending. This demonstrates one specific protected-write restriction, not universal network/host isolation or a physical deletion attestation. The source bundle includes the redacted run IDs, manifest digests and exact runtime prerequisites in `docs/EVIDENCE-SUMMARY.md` and `docs/RELEASE.md`. After extracting it, run `shasum -a 256 -c SHA256SUMS` from the bundle root to verify the files; the offline calculator and fixture tests do not prove fresh OpenShell execution.
 
 ## Try the standalone calculator
 
