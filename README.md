@@ -6,7 +6,9 @@ The power goes out. Hearth helps you decide what to keep on by estimating how lo
 
 ## Try the live demo
 
-[**Open Hearth (HTTPS)**](https://boating-fda-snowboard-net.trycloudflare.com/) — no account or installation. Change the battery capacity, compare loads and run the plan. This is a temporary, capacity-limited public demo; allow around a minute for a real calculation. If it is unavailable, use the standalone calculator below.
+[**Watch the 30-second video**](https://www.youtube.com/watch?v=z1Qif3MgcuU) — actual UI capture and redacted evidence from a separate real security run. Holiday scenes and synthetic narration were generated with Google Flow; Flow is not needed to run Hearth.
+
+[**Open Hearth (HTTPS)**](https://boating-fda-snowboard-net.trycloudflare.com/) — no account or installation. Change the battery capacity, compare loads and run the plan. This is a temporary, capacity-limited public demo (20 total calculations, 5 per rolling hour, one calculation at a time); allow around a minute for a real calculation. If it is unavailable, use the standalone calculator below.
 
 In a verified external run with a fully charged 1024 Wh battery, 85% conversion efficiency and a 20% reserve, Hearth returned **696.32 Wh usable**, **17 h 24 min at 40 W**, and **2 h 03 min at 340 W**, with sandbox cleanup confirmed. The reserve applies to currently charged energy, not a fixed minimum state of charge. The kettle comparison assumes continuous draw rather than a normal boil cycle. These are planning estimates, not measurements or electrical advice. Hearth does not control appliances.
 
