@@ -2,6 +2,8 @@
 
 The power goes out. Hearth helps you decide what to keep on by estimating how long a battery will last under different loads.
 
+[**Current live source bundle**](Hearth-R16-live-source-review.zip) · [Contest entry](https://dev.to/vlad_epshtein/clawmas-hearth-keep-the-lights-skip-the-kettle-342o)
+
 ## Try the live demo
 
 [**Open Hearth (HTTPS)**](https://boating-fda-snowboard-net.trycloudflare.com/) — no account or installation. Change the battery capacity, compare loads and run the plan. This is a temporary, capacity-limited public demo; allow around a minute for a real calculation. If it is unavailable, use the standalone calculator below.
@@ -31,7 +33,9 @@ The fixed 512 Wh fixture yields 348.16 Wh usable, 8.704 h at 40 W and 1.024 h at
 
 ## Source and release scope
 
-The public source snapshot is a sanitized calculator and CLI review candidate, **not the exact current live deployment package**. Its live image pin is intentionally unset; do not run the CLI live until an approved image has been built, pinned and checked. See [earlier evidence scope](docs/EVIDENCE.md), [reproduction prerequisites](docs/LIVE-REPRODUCTION.md), [rights and approvals](docs/RIGHTS.md) and [contents](CONTENTS.md).
+**Current R16-derived live source:** [Download the source review bundle](Hearth-R16-live-source-review.zip) (SHA-256 `51f04fbae987914705b8398e1e084a40bdb27a8c5603b0d6f304677988dc3c2a`). Includes the deployed planner, OpenClaw plugin, OpenShell bridge, public web UI and ingress, quota recovery, test suite, and reproduction/evidence notes. The bundle is source-only: runtime images, model weights, credentials and private configuration are not included. Read its README, docs/RELEASE.md, docs/EVIDENCE-SUMMARY.md and docs/QA.md. Verify SHA256SUMS before using it. Independent source/fixture QA: 372 passed, 6 skipped out of 378 distinct checks; the fixture checks are not fresh live proof. The source archive records four verified runs before temporary tunnel restoration; post-restoration end-to-end verification remains pending.
+
+The older loose files in the repository are the historical sanitized calculator and CLI review snapshot, **not the current live source**. Their live image pin is unset. See [earlier evidence scope](docs/EVIDENCE.md), [reproduction prerequisites](docs/LIVE-REPRODUCTION.md), [rights and approvals](docs/RIGHTS.md) and [contents](CONTENTS.md).
 
 ## Contest and demo
 

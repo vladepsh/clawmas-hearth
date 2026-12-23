@@ -1,7 +1,7 @@
 d53dbfebfe258c65626ffecb29edf401416dfa500b810b8b46fe53c9f91635fe  ./.gitignore
 81e01b0fbc246e350a7f51bd37a4e3839243462297666cb754f7ead1e93dbaba  ./CONTENTS.md
 e3807b18c18d3e4f98838308f9f63aeec38e7e54c86f364dd2054c38bb34c53e  ./Dockerfile.example
-34a234d185a78c9e8e353207c3cb1604eaac5a74dcb970dc61612004ba085321  ./README.md
+9863a568d54dcb62e8fada513438e04fb32bbfda42f6e5b57f39cd78c06e3cda  ./README.md
 415085b40b20f52cb3c0df7077b834879e6cbe5324e03f651333b177b12cf3de  ./cli/plugin/README.md
 193013f2d34907c82238fd555cf7d102b74f94dfa1dbb3ccef315f45193c3959  ./cli/plugin/contest/driver-profile.example.json
 14aec097a5f4c61adfae15eb9fadca4a35acedd04233861f6bbfa936644d2991  ./cli/plugin/contest/openclaw-config.contest.example.json
@@ -27,3 +27,4 @@ f8c6c37d7c8e6fd3ceee16f5c3e5bdc1ff33777aa5c1b06be74d58692c8ff32d  ./docs/EVIDENC
 8973dd31277640b4709b922066ac455c9652dcca28e248ea40fdaa3c138e513c  ./examples/expected.json
 a5491d5e3dd2ae8af7288c3b9131cbe147aa9e00983ea35a4e12e4d486c85b31  ./examples/outage.json
 41721bf51d17d9098b8af494df43421548aa485d9050d811b3fb3bd0f1d9b4eb  ./hearth/plan.py
+51f04fbae987914705b8398e1e084a40bdb27a8c5603b0d6f304677988dc3c2a  ./Hearth-R16-live-source-review.zip
