@@ -1,7 +1,7 @@
 d53dbfebfe258c65626ffecb29edf401416dfa500b810b8b46fe53c9f91635fe  ./.gitignore
 81e01b0fbc246e350a7f51bd37a4e3839243462297666cb754f7ead1e93dbaba  ./CONTENTS.md
 e3807b18c18d3e4f98838308f9f63aeec38e7e54c86f364dd2054c38bb34c53e  ./Dockerfile.example
-fd1de701c7fcc8b1b3606aaf0e9bf4988ceaa68bb0e2069be33503a4258cc503  ./README.md
+4764ec1f3a5703d5489b9480006aaf93bd984ef87b85221367eb5294872f958a  ./README.md
 415085b40b20f52cb3c0df7077b834879e6cbe5324e03f651333b177b12cf3de  ./cli/plugin/README.md
 193013f2d34907c82238fd555cf7d102b74f94dfa1dbb3ccef315f45193c3959  ./cli/plugin/contest/driver-profile.example.json
 14aec097a5f4c61adfae15eb9fadca4a35acedd04233861f6bbfa936644d2991  ./cli/plugin/contest/openclaw-config.contest.example.json
